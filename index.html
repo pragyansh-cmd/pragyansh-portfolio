@@ -3,109 +3,158 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Pragyansh Gaur - BCA Student, Developer and Technology Enthusiast">
-  <title>Pragyansh Gaur | Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Pragyansh Gaur - Developer, BCA Student and Technology Enthusiast">
+  <title>Pragyansh Gaur | Creative Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+<div class="cursor-glow"></div>
+
 <header class="navbar">
-  <a href="#" class="logo">PG<span>.</span></a>
-  <nav>
+  <a href="#home" class="logo">P<span>.</span>G</a>
+  <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+  <nav class="nav-links">
     <a href="#home">Home</a>
     <a href="#about">About</a>
     <a href="#skills">Skills</a>
     <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
+    <a href="#contact" class="nav-contact">Let's Talk ↗</a>
   </nav>
-  <a href="#contact" class="nav-btn">Let's Talk ↗</a>
 </header>
 
 <main>
 <section class="hero" id="home">
   <div class="hero-content">
-    <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
-    <h1>Hi, I'm <span>Pragyansh Gaur.</span></h1>
-    <h2>Building Digital Experiences.</h2>
-    <p class="intro">I'm a BCA student and aspiring developer passionate about technology, web development and creating meaningful digital projects.</p>
-    <div class="hero-buttons">
-      <a href="#projects" class="primary-btn">Explore My Work ↗</a>
-      <a href="#contact" class="secondary-btn">Contact Me</a>
+    <div class="availability">
+      <span class="pulse"></span> OPEN TO LEARNING & OPPORTUNITIES
+    </div>
+
+    <p class="hero-small">HELLO, I'M PRAGYANSH GAUR</p>
+
+    <h1>Turning ideas<br>into <span class="gradient-text">digital</span><br>experiences<span class="dot">.</span></h1>
+
+    <p class="hero-description">
+      BCA Student · Aspiring Developer · Technology Enthusiast.
+      Exploring web development and AI to build meaningful digital experiences.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#projects" class="button-primary">Explore My Work <span>↗</span></a>
+      <a href="#about" class="button-outline">Discover More ↓</a>
+    </div>
+
+    <div class="hero-socials">
+      <a href="https://github.com/pragyansh-cmd" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+      <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
     </div>
   </div>
-  <div class="hero-card">
-    <div class="profile-circle">PG</div>
-    <p class="available">● OPEN TO OPPORTUNITIES</p>
-    <h3>Developer in Progress</h3>
-    <p>Learning · Building · Growing</p>
+
+  <div class="hero-visual">
+    <div class="orbit orbit-one"></div>
+    <div class="orbit orbit-two"></div>
+    <div class="hero-monogram">PG<span>.</span></div>
+    <div class="floating-tag tag-one">HTML / CSS</div>
+    <div class="floating-tag tag-two">AI & TECH</div>
+    <div class="floating-tag tag-three">CREATIVE MIND</div>
+    <div class="visual-caption">DESIGN · DEVELOP · LEARN</div>
+  </div>
+
+  <div class="hero-bottom">SCROLL TO EXPLORE <span>↓</span></div>
+</section>
+
+<div class="marquee">
+  <div class="marquee-track">
+    <span>CREATIVITY ✳ TECHNOLOGY ✳ DEVELOPMENT ✳ INNOVATION ✳ </span>
+    <span>CREATIVITY ✳ TECHNOLOGY ✳ DEVELOPMENT ✳ INNOVATION ✳ </span>
+  </div>
+</div>
+
+<section class="section about" id="about">
+  <div class="section-label">01 / ABOUT ME</div>
+  <div class="about-content">
+    <h2>Curious mind.<br><span class="gradient-text">Creative approach.</span></h2>
+    <div>
+      <p class="large-text">
+        I'm Pragyansh, a BCA student passionate about technology and building things that make a difference.
+      </p>
+      <p class="muted-text">
+        My journey revolves around learning web technologies, exploring Artificial Intelligence and turning ideas into practical projects. I believe every project is an opportunity to learn something new.
+      </p>
+      <a href="#contact" class="text-link">Let's connect <span>↗</span></a>
+    </div>
+  </div>
+  <div class="about-stats">
+    <div><strong>01</strong><span>Curiosity First</span></div>
+    <div><strong>02</strong><span>Always Learning</span></div>
+    <div><strong>03</strong><span>Building Projects</span></div>
   </div>
 </section>
 
-<section class="section" id="about">
-  <p class="eyebrow">GET TO KNOW ME</p>
-  <h2>About <span>Me</span></h2>
-  <p class="section-text">I'm pursuing a Bachelor of Computer Applications (BCA). I enjoy exploring new technologies, solving problems and turning ideas into practical digital experiences.</p>
-  <div class="stats">
-    <div><h3>BCA</h3><p>Education</p></div>
-    <div><h3>Web</h3><p>Development Interest</p></div>
-    <div><h3>AI</h3><p>Technology Interest</p></div>
+<section class="section skills" id="skills">
+  <div class="section-label">02 / WHAT I DO</div>
+  <h2>My creative <span class="gradient-text">toolkit.</span></h2>
+  <p class="muted-text">Technologies and tools I'm learning and working with.</p>
+
+  <div class="skills-grid">
+    <div class="skill-card"><span>01</span><h3>HTML5</h3><p>Web Structure</p></div>
+    <div class="skill-card"><span>02</span><h3>CSS3</h3><p>Visual Design</p></div>
+    <div class="skill-card"><span>03</span><h3>JavaScript</h3><p>Web Interactions</p></div>
+    <div class="skill-card"><span>04</span><h3>Python</h3><p>Programming</p></div>
+    <div class="skill-card"><span>05</span><h3>GitHub</h3><p>Version Control</p></div>
+    <div class="skill-card"><span>06</span><h3>IBM Granite</h3><p>AI Exploration</p></div>
+    <div class="skill-card"><span>07</span><h3>Flask</h3><p>Backend Development</p></div>
+    <div class="skill-card"><span>08</span><h3>Superset</h3><p>BI & Dashboard Research</p></div>
   </div>
 </section>
 
-<section class="section" id="skills">
-  <p class="eyebrow">WHAT I WORK WITH</p>
-  <h2>My <span>Skills</span></h2>
-  <div class="skill-grid">
-    <div class="skill">HTML5</div>
-    <div class="skill">CSS3</div>
-    <div class="skill">JavaScript</div>
-    <div class="skill">Python</div>
-    <div class="skill">Git & GitHub</div>
-    <div class="skill">Web Development</div>
-    <div class="skill">IBM watsonx.ai</div>
-    <div class="skill">Data Visualization</div>
+<section class="section projects" id="projects">
+  <div class="section-label">03 / SELECTED WORK</div>
+  <div class="project-heading">
+    <h2>Ideas into <span class="gradient-text">reality.</span></h2>
+    <p class="muted-text">A selection of my learning and development projects.</p>
   </div>
-</section>
 
-<section class="section" id="projects">
-  <p class="eyebrow">MY RECENT WORK</p>
-  <h2>Featured <span>Projects</span></h2>
-  <div class="project-grid">
-    <article class="project-card">
-      <div class="project-icon">✦</div>
-      <p class="project-type">AI · EDUCATION</p>
-      <h3>EduAdapt</h3>
-      <p>An AI-powered learning assistant designed to simplify educational content for different learning levels.</p>
-      <div class="tags"><span>Python</span><span>Flask</span><span>IBM Granite</span></div>
-      <a href="https://github.com" target="_blank" rel="noopener noreferrer">View Project ↗</a>
+  <div class="projects-grid">
+    <article class="project-card project-one">
+      <div class="project-top"><span>01 / AI & EDUCATION</span><span>✳</span></div>
+      <div class="project-art art-one"><div class="art-symbol">E<span>.</span></div><div class="art-caption">LEARN DIFFERENTLY</div></div>
+      <div class="project-info">
+        <h3>EduAdapt</h3>
+        <p>An AI-powered learning assistant designed to simplify educational content for different proficiency levels.</p>
+        <div class="project-tags"><span>Python</span><span>Flask</span><span>IBM Granite</span></div>
+        <a href="https://github.com/pragyansh-cmd" target="_blank" rel="noopener noreferrer">Explore Project ↗</a>
+      </div>
     </article>
-    <article class="project-card">
-      <div class="project-icon">◈</div>
-      <p class="project-type">DATA · DASHBOARDS</p>
-      <h3>AtmoSync</h3>
-      <p>A project involving dashboard planning, documentation and business intelligence research.</p>
-      <div class="tags"><span>Superset</span><span>BI</span><span>Documentation</span></div>
-      <a href="https://github.com" target="_blank" rel="noopener noreferrer">View Project ↗</a>
+
+    <article class="project-card project-two">
+      <div class="project-top"><span>02 / DATA & BI</span><span>◈</span></div>
+      <div class="project-art art-two"><div class="art-symbol">A<span>.</span></div><div class="art-caption">DATA INTO INSIGHTS</div></div>
+      <div class="project-info">
+        <h3>AtmoSync</h3>
+        <p>Business intelligence project work involving dashboard planning, Superset research and documentation.</p>
+        <div class="project-tags"><span>Superset</span><span>BI Research</span><span>Documentation</span></div>
+        <a href="https://github.com/pragyansh-cmd" target="_blank" rel="noopener noreferrer">Explore Work ↗</a>
+      </div>
     </article>
   </div>
 </section>
 
-<section class="section contact" id="contact">
-  <p class="eyebrow">LET'S CONNECT</p>
-  <h2>Have a project in <span>mind?</span></h2>
-  <p>I'm always interested in learning, collaborating and exploring new opportunities.</p>
-  <div class="hero-buttons">
-    <a href="mailto:your-email@example.com" class="primary-btn">Email Me ↗</a>
-    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="secondary-btn">LinkedIn ↗</a>
-    <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="secondary-btn">GitHub ↗</a>
-  </div>
+<section class="contact-section" id="contact">
+  <div class="section-label">04 / GET IN TOUCH</div>
+  <p class="contact-kicker">HAVE AN IDEA?</p>
+  <h2>Let's make<br><span class="gradient-text">something great.</span></h2>
+  <a class="button-primary" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
+  <p class="contact-note">Open to learning, collaboration and new opportunities.</p>
 </section>
 </main>
 
 <footer>
-  <p>© 2026 Pragyansh Gaur. Built with passion.</p>
+  <a href="#home" class="logo">P<span>.</span>G</a>
+  <p>© <span id="year">2026</span> Pragyansh Gaur. Designed with curiosity.</p>
+  <a href="#home">BACK TO TOP ↑</a>
 </footer>
 
 <script src="script.js"></script>
