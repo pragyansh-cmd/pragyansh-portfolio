@@ -1,107 +1,66 @@
 document.addEventListener("DOMContentLoaded", () => {
-  // Mobile navigation
   const menuToggle = document.getElementById("menuToggle");
   const navLinks = document.getElementById("navLinks");
 
   if (menuToggle && navLinks) {
     menuToggle.addEventListener("click", () => {
-      const isOpen = navLinks.classList.toggle("active");
-      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      const open = navLinks.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(open));
+      menuToggle.textContent = open ? "✕" : "☰";
     });
 
-    navLinks.querySelectorAll("a").forEach((link) => {
+    navLinks.querySelectorAll("a").forEach(link => {
       link.addEventListener("click", () => {
-        navLinks.classList.remove("active");
+        navLinks.classList.remove("open");
         menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
       });
     });
   }
 
-  // Visitor's local date and time
   const clock = document.getElementById("visitorClock");
 
   function updateClock() {
     if (!clock) return;
-
     const now = new Date();
-
     const date = new Intl.DateTimeFormat(undefined, {
-      weekday: "short",
       day: "2-digit",
       month: "short",
       year: "numeric"
     }).format(now);
-
     const time = new Intl.DateTimeFormat(undefined, {
       hour: "2-digit",
       minute: "2-digit",
-      second: "2-digit",
       hour12: true
     }).format(now);
-
     clock.textContent = `${date} · ${time}`;
   }
 
   updateClock();
-  setInterval(updateClock, 1000);
+  setInterval(updateClock, 30000);
 
-  // Automatic copyright year
   const year = document.getElementById("year");
-  if (year) {
-    year.textContent = new Date().getFullYear();
-  }
+  if (year) year.textContent = new Date().getFullYear();
 
-  // Scroll reveal animation
-  const revealElements = document.querySelectorAll(".reveal");
+  const revealItems = document.querySelectorAll(
+    ".section-kicker, .door-card, .timeline-entry, .project-card, .experience-list article, .values-grid article"
+  );
 
   if ("IntersectionObserver" in window) {
-    const observer = new IntersectionObserver(
-      (entries, currentObserver) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("visible");
-            currentObserver.unobserve(entry.target);
-          }
-        });
-      },
-      {
-        threshold: 0.12,
-        rootMargin: "0px 0px -40px 0px"
-      }
-    );
+    const observer = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
 
-    revealElements.forEach((element) => {
-      observer.observe(element);
+    revealItems.forEach(item => {
+      item.classList.add("reveal");
+      observer.observe(item);
     });
   } else {
-    revealElements.forEach((element) => {
-      element.classList.add("visible");
-    });
+    revealItems.forEach(item => item.classList.add("visible"));
   }
-
-  // Cursor glow effect (desktop only)
-  const cursorGlow = document.getElementById("cursorGlow");
-
-  if (cursorGlow && window.matchMedia("(pointer: fine)").matches) {
-    window.addEventListener("pointermove", (event) => {
-      cursorGlow.style.transform =
-        `translate3d(${event.clientX}px, ${event.clientY}px, 0)`;
-    });
-  }
-
-  // Smooth scrolling for internal links
-  document.querySelectorAll('a[href^="#"]').forEach((link) => {
-    link.addEventListener("click", (event) => {
-      const targetId = link.getAttribute("href");
-      const target = document.querySelector(targetId);
-
-      if (target) {
-        event.preventDefault();
-        target.scrollIntoView({
-          behavior: "smooth",
-          block: "start"
-        });
-      }
-    });
-  });
 });
