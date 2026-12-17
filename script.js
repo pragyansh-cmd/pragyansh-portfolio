@@ -1,102 +1,86 @@
+// Mobile Navigation
 const menuToggle = document.getElementById("menuToggle");
-const sideNav = document.getElementById("sideNav");
-const visitorClock = document.getElementById("visitorClock");
-const year = document.getElementById("year");
-const cursorGlow = document.getElementById("cursorGlow");
-const loader = document.getElementById("loader");
+const navLinks = document.getElementById("navLinks");
 
-// Mobile navigation
-menuToggle?.addEventListener("click", () => {
-  const isOpen = sideNav.classList.toggle("open");
-  menuToggle.setAttribute("aria-expanded", String(isOpen));
-  menuToggle.textContent = isOpen ? "✕" : "☰";
-});
-
-document.querySelectorAll(".nav-link, .space-nav a").forEach(link => {
-  link.addEventListener("click", () => {
-    sideNav.classList.remove("open");
-    menuToggle.textContent = "☰";
-    menuToggle.setAttribute("aria-expanded", "false");
+if (menuToggle && navLinks) {
+  menuToggle.addEventListener("click", () => {
+    navLinks.classList.toggle("open");
+    menuToggle.textContent =
+      navLinks.classList.contains("open") ? "✕" : "☰";
   });
-});
 
-// Visitor's local clock
+  navLinks.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      menuToggle.textContent = "☰";
+    });
+  });
+}
+
+// Live Local Clock
 function updateClock() {
-  if (!visitorClock) return;
+  const clock = document.getElementById("localClock");
 
-  const now = new Date();
-  const time = now.toLocaleTimeString([], {
-    hour: "2-digit",
-    minute: "2-digit",
-    second: "2-digit"
-  });
+  if (clock) {
+    const now = new Date();
 
-  visitorClock.textContent = `LOCAL TIME — ${time}`;
+    clock.textContent = now.toLocaleTimeString([], {
+      hour: "2-digit",
+      minute: "2-digit",
+      second: "2-digit"
+    });
+  }
 }
 
 updateClock();
 setInterval(updateClock, 1000);
 
-// Automatic copyright year
+// Automatic Footer Year
+const year = document.getElementById("year");
+
 if (year) {
   year.textContent = new Date().getFullYear();
 }
 
-// Cursor glow
-document.addEventListener("mousemove", event => {
-  if (!cursorGlow) return;
+// Page Loader
+window.addEventListener("load", () => {
+  const loader = document.getElementById("loader");
 
-  cursorGlow.style.left = `${event.clientX}px`;
-  cursorGlow.style.top = `${event.clientY}px`;
+  if (loader) {
+    setTimeout(() => {
+      loader.classList.add("hidden");
+    }, 500);
+  }
 });
 
-// Active navigation while scrolling
-const sections = document.querySelectorAll("main section[id]");
-const navLinks = document.querySelectorAll(".nav-link");
-
-const sectionObserver = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (!entry.isIntersecting) return;
-
-    navLinks.forEach(link => {
-      link.classList.toggle(
-        "active",
-        link.getAttribute("href") === `#${entry.target.id}`
-      );
-    });
-  });
-}, { threshold: 0.35 });
-
-sections.forEach(section => sectionObserver.observe(section));
-
-// Smooth reveal animations
+// Smooth Reveal Animation
 const revealElements = document.querySelectorAll(
-  ".section-heading, .project-card, .step, .values-grid article, .about-copy, .space-window"
+  ".section-heading, .about-copy, .about-card, .skill-card, .project-card, .timeline-item, .experience-card, .root-card, .roots-visual"
 );
 
-revealElements.forEach(element => element.classList.add("reveal"));
-
-const revealObserver = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add("visible");
-      revealObserver.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.12 });
-
-revealElements.forEach(element => revealObserver.observe(element));
-
-// Entrance loader
-window.addEventListener("load", () => {
-  if (!loader) return;
-
-  setTimeout(() => {
-    loader.classList.add("loader-hidden");
-  }, 500);
+revealElements.forEach(element => {
+  element.style.opacity = "0";
+  element.style.transform = "translateY(25px)";
+  element.style.transition = "opacity .7s ease, transform .7s ease";
 });
 
-// Respect reduced-motion preferences
-if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  document.documentElement.style.scrollBehavior = "auto";
+if ("IntersectionObserver" in window) {
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = "1";
+        entry.target.style.transform = "translateY(0)";
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {
+    threshold: 0.12
+  });
+
+  revealElements.forEach(element => observer.observe(element));
+} else {
+  revealElements.forEach(element => {
+    element.style.opacity = "1";
+    element.style.transform = "none";
+  });
 }
