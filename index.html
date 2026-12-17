@@ -3,254 +3,206 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#050505">
-  <meta name="description" content="Pragyansh Gaur — Aspiring Software Developer exploring web technologies, AI and creative digital experiences.">
-  <title>Pragyansh Gaur | Digital Universe</title>
+  <meta name="theme-color" content="#090911">
+  <meta name="description" content="Pragyansh Gaur — Developer, BCA student and technology enthusiast.">
+  <title>Pragyansh Gaur | Developer Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
   <div class="loader" id="loader">
-    <span>PG</span>
-    <p>ENTERING THE UNIVERSE</p>
+    <span>PG.</span>
+    <p>BUILDING SOMETHING MEANINGFUL</p>
   </div>
 
-  <div class="cursor-glow" id="cursorGlow"></div>
-
-  <header class="topbar">
-    <a class="brand" href="#home">PG<span>®</span></a>
-    <span class="topbar-note">INDEPENDENT DEVELOPER · INDIA</span>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+  <header class="navbar">
+    <a class="logo" href="#home">PG<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    <nav id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#journey">Journey</a>
+      <a href="#roots">My Roots</a>
+      <a href="#contact" class="nav-contact">Let's Connect ↗</a>
+    </nav>
   </header>
 
-  <nav class="side-nav" id="sideNav">
-    <a href="#home" class="nav-link active">01 <span>HOME</span></a>
-    <a href="#about" class="nav-link">02 <span>ABOUT</span></a>
-    <a href="#projects" class="nav-link">03 <span>PROJECTS</span></a>
-    <a href="#space" class="nav-link">04 <span>SPACE</span></a>
-    <a href="#journey" class="nav-link">05 <span>JOURNEY</span></a>
-    <a href="#contact" class="nav-link">06 <span>CONTACT</span></a>
-  </nav>
-
   <main>
-    <!-- HERO / PORTRAIT -->
     <section class="hero section" id="home">
-      <div class="hero-topline">
-        <span>PORTFOLIO — 2026</span>
-        <span class="live-status"><i></i> AVAILABLE TO CONNECT</span>
-      </div>
-
       <div class="hero-content">
-        <div class="hero-copy">
-          <p class="eyebrow">HELLO, I'M</p>
-          <h1>PRAGYANSH<br><span>GAUR.</span></h1>
-          <p class="hero-role">ASPIRING SOFTWARE DEVELOPER<br>EXPLORING THE DIGITAL FRONTIER.</p>
-          <p class="hero-description">
-            I turn curiosity into code, ideas into experiments,
-            and learning into meaningful digital experiences.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-light" href="#projects">EXPLORE MY WORK ↗</a>
-            <a class="text-link" href="#about">DISCOVER MY STORY ↓</a>
-          </div>
+        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR LEARNING & OPPORTUNITIES</p>
+        <h1>HI, I'M<br><span>PRAGYANSH</span><br>GAUR<span class="purple">.</span></h1>
+        <h2>Developer in progress. <span>Dreamer by nature.</span></h2>
+        <p class="hero-description">
+          I build digital experiences, explore technology
+          and turn curiosity into meaningful projects.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">Explore My Work ↗</a>
+          <a class="btn secondary" href="#contact">Let's Talk</a>
         </div>
-
-        <div class="portrait-wrap">
-          <div class="portrait-frame">
-            <img src="profile.png" alt="Portrait of Pragyansh Gaur" onerror="this.style.display='none'">
-            <div class="portrait-fallback">
-              <span>YOUR<br>PHOTO<br>GOES HERE</span>
-              <small>PROFILE IMAGE</small>
-            </div>
-          </div>
-          <span class="portrait-caption">FIG. 01 — THE PERSON BEHIND THE CODE</span>
+        <div class="social-links">
+          <a href="https://github.com/pragyansh-cmd" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/pragyansh-gaur-457609380" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="mailto:pragyanshgaur7@gmail.com">Email ↗</a>
         </div>
       </div>
-
+      <div class="hero-visual">
+        <div class="portrait-frame">
+          <img src="profile.png" alt="Pragyansh Gaur" onerror="this.style.display='none'">
+          <div class="portrait-fallback">PG<span>.</span></div>
+        </div>
+        <div class="floating-note note-one">✦ Creative Mind</div>
+        <div class="floating-note note-two">⌘ Code & Create</div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+      </div>
       <div class="hero-bottom">
-        <span>SCROLL TO EXPLORE ↓</span>
-        <span id="visitorClock">LOCAL TIME — --:--:--</span>
-        <span>26°N · INDIA</span>
+        <span>SCROLL TO EXPLORE</span>
+        <span id="localClock">YOUR LOCAL TIME</span>
       </div>
     </section>
 
-    <!-- ORANGE 3D INTRO -->
-    <section class="intro-world section" id="intro">
-      <div class="section-kicker"><span>01 / THE INTRODUCTION</span><span>CREATIVE MIND · DEVELOPER</span></div>
-      <div class="orange-world">
-        <div class="world-sun"></div>
-        <div class="world-orbit orbit-one"></div>
-        <div class="world-orbit orbit-two"></div>
-        <div class="world-block block-one"></div>
-        <div class="world-block block-two"></div>
-        <div class="world-block block-three"></div>
-        <div class="world-tile tile-one"></div>
-        <div class="world-tile tile-two"></div>
-        <div class="world-car">✦</div>
-        <div class="world-title">
-          <span>WELCOME TO MY WORLD</span>
-          <h2>CURIOUS<br>BY NATURE.</h2>
-          <p>BUILDING WHAT'S NEXT.</p>
-        </div>
-        <div class="world-instruction">SCROLL TO MOVE AROUND ↘</div>
+    <section class="section about" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">01 / THE PERSON BEHIND THE CODE</p>
+        <h2>More than <span>just a developer.</span></h2>
       </div>
-    </section>
-
-    <!-- SOLAR SYSTEM ABOUT -->
-    <section class="about section" id="about">
-      <div class="section-kicker"><span>02 / ABOUT ME</span><span>A LITTLE ABOUT MY UNIVERSE</span></div>
-      <div class="solar-layout">
-        <div class="solar-labels">
-          <span class="active">01 — SUN</span>
-          <span>02 — MERCURY</span>
-          <span>03 — VENUS</span>
-          <span>04 — EARTH</span>
-          <span>05 — MARS</span>
-          <span>06 — JUPITER</span>
-          <span>07 — SATURN</span>
-        </div>
-        <div class="solar-system" aria-label="Animated solar system illustration">
-          <div class="sun"></div>
-          <div class="planet-orbit orbit-a"><i class="planet mercury"></i></div>
-          <div class="planet-orbit orbit-b"><i class="planet venus"></i></div>
-          <div class="planet-orbit orbit-c"><i class="planet earth"></i></div>
-          <div class="planet-orbit orbit-d"><i class="planet mars"></i></div>
-          <div class="planet-orbit orbit-e"><i class="planet jupiter"></i></div>
-        </div>
+      <div class="about-grid">
         <div class="about-copy">
-          <span class="eyebrow">THE PERSON BEHIND THE SCREEN</span>
-          <h2>ABOUT<br>ME<span>.</span></h2>
-          <p>
-            I'm Pragyansh Gaur, a BCA student at Chhatrapati Shahu Ji Maharaj University.
-            I enjoy programming, building web experiences and exploring artificial intelligence.
-          </p>
-          <p>
-            My journey is about staying curious, learning consistently and creating projects
-            that turn knowledge into practical experience.
-          </p>
-          <a class="text-link" href="#journey">EXPLORE MY JOURNEY ↗</a>
+          <p class="large-copy">Curiosity brought me here. Consistency keeps me moving.</p>
+          <p>I'm Pragyansh Gaur, a BCA student at Chhatrapati Shahu Ji Maharaj University. I enjoy learning programming, exploring new technologies and building projects that solve real problems.</p>
+          <p>My journey started in 2025. Today, I am strengthening my foundations and working towards freelance opportunities in 2026.</p>
+        </div>
+        <div class="about-card">
+          <div class="card-symbol">✳</div>
+          <h3>A little about me</h3>
+          <p><strong>Education</strong><br>Bachelor of Computer Applications</p>
+          <p><strong>University</strong><br>CSJMU, Kanpur</p>
+          <p><strong>Expected graduation</strong><br>2028</p>
+          <p><strong>Current focus</strong><br>Development & problem solving</p>
         </div>
       </div>
     </section>
 
-    <!-- PROJECTS -->
-    <section class="projects section" id="projects">
-      <div class="section-kicker"><span>03 / SELECTED WORK</span><span>IDEAS MADE REAL</span></div>
+    <section class="section skills" id="skills">
       <div class="section-heading">
-        <p class="eyebrow">A COLLECTION OF EXPERIMENTS</p>
-        <h2>PROJECTS<span>.</span></h2>
+        <p class="eyebrow">02 / WHAT I WORK WITH</p>
+        <h2>Skills & <span>tools.</span></h2>
       </div>
-
-      <div class="project-grid">
-        <a class="project-card project-one" href="https://github.com/pragyansh-cmd/EduAdaptt" target="_blank" rel="noopener">
-          <div class="project-art art-edu"><span>AI</span><i>✳</i></div>
-          <div class="project-info">
-            <div><span class="project-type">AI · WEB APP</span><span class="project-year">2026</span></div>
-            <h3>EduAdapt</h3>
-            <p>AI-powered learning assistant using IBM Granite to simplify educational content.</p>
-            <span class="project-open">VIEW PROJECT ↗</span>
-          </div>
-        </a>
-
-        <a class="project-card project-two" href="https://github.com/pragyansh-cmd/CogniStream-Developer-Analytics" target="_blank" rel="noopener">
-          <div class="project-art art-cogni"><span>COGNI</span><i>◉</i></div>
-          <div class="project-info">
-            <div><span class="project-type">DEVELOPER ANALYTICS</span><span class="project-year">2026</span></div>
-            <h3>CogniStream</h3>
-            <p>A developer analytics project from my GitHub portfolio.</p>
-            <span class="project-open">VIEW PROJECT ↗</span>
-          </div>
-        </a>
-
-        <a class="project-card project-three" href="https://github.com/pragyansh-cmd/Hand-Pen" target="_blank" rel="noopener">
-          <div class="project-art art-hand"><span>HAND<br>PEN</span><i>✎</i></div>
-          <div class="project-info">
-            <div><span class="project-type">CREATIVE PROJECT</span><span class="project-year">2026</span></div>
-            <h3>Hand-Pen</h3>
-            <p>A project from my hands-on development journey.</p>
-            <span class="project-open">VIEW PROJECT ↗</span>
-          </div>
-        </a>
-
-        <a class="project-card project-four" href="https://github.com/pragyansh-cmd/C-Expense-Tracker" target="_blank" rel="noopener">
-          <div class="project-art art-code"><span>{ C }</span><i>+</i></div>
-          <div class="project-info">
-            <div><span class="project-type">C PROGRAMMING</span><span class="project-year">2026</span></div>
-            <h3>C Expense Tracker</h3>
-            <p>A C programming project focused on tracking expenses.</p>
-            <span class="project-open">VIEW PROJECT ↗</span>
-          </div>
-        </a>
-      </div>
-      <a class="all-projects" href="https://github.com/pragyansh-cmd" target="_blank" rel="noopener">EXPLORE ALL GITHUB PROJECTS ↗</a>
-    </section>
-
-    <!-- SCI-FI DEVELOPER SPACE -->
-    <section class="space section" id="space">
-      <div class="section-kicker"><span>04 / DEVELOPER SPACE</span><span>MISSION: KEEP BUILDING</span></div>
-      <div class="space-scene">
-        <div class="space-stars"></div>
-        <div class="space-window">
-          <div class="space-planet"></div>
-          <div class="space-console">
-            <span class="console-label">PERSONAL PROFILE / 001</span>
-            <h2>PRAGYANSH<br>GAUR</h2>
-            <div class="console-stats">
-              <span>STATUS <b>LEARNING</b></span>
-              <span>FOCUS <b>WEB · AI</b></span>
-              <span>MISSION <b>BUILD & GROW</b></span>
-            </div>
-          </div>
-          <div class="robot">🤖</div>
-          <div class="space-floor"></div>
-          <div class="space-nav"><a href="#home">HOME</a><a href="#about">ABOUT</a><a href="#projects">PROJECTS</a><a href="#contact">CONTACT</a></div>
-        </div>
-        <p class="space-caption">A SMALL STEP TODAY. A BIGGER WORLD TOMORROW.</p>
+      <div class="skills-grid">
+        <div class="skill-card"><span>01</span><h3>C</h3><p>Programming fundamentals</p></div>
+        <div class="skill-card"><span>02</span><h3>Python</h3><p>Programming & logic</p></div>
+        <div class="skill-card"><span>03</span><h3>HTML</h3><p>Web structure</p></div>
+        <div class="skill-card"><span>04</span><h3>CSS</h3><p>Web styling</p></div>
+        <div class="skill-card"><span>05</span><h3>JavaScript</h3><p>Interactive web</p></div>
+        <div class="skill-card"><span>06</span><h3>GitHub</h3><p>Version control & collaboration</p></div>
       </div>
     </section>
 
-    <!-- JOURNEY / STAIRCASE -->
-    <section class="journey section" id="journey">
-      <div class="section-kicker"><span>05 / THE JOURNEY</span><span>EVERY STEP COUNTS</span></div>
+    <section class="section projects" id="projects">
       <div class="section-heading">
-        <p class="eyebrow">LEARNING · BUILDING · GROWING</p>
-        <h2>MY JOURNEY<span>.</span></h2>
+        <p class="eyebrow">03 / SELECTED WORK</p>
+        <h2>Things I've <span>built.</span></h2>
       </div>
-      <div class="staircase">
-        <article class="step step-one"><span>2025</span><h3>THE BEGINNING</h3><p>Started my BCA journey and began building a foundation in computer applications.</p></article>
-        <article class="step step-two"><span>2025 — 2026</span><h3>LEARNING TO BUILD</h3><p>Explored C, Python, HTML, CSS, JavaScript and started creating practical projects.</p></article>
-        <article class="step step-three"><span>2026</span><h3>INTERNSHIP EXPERIENCES</h3><p>Participated in learning and internship experiences with Edunet Foundation and Infotact Solutions.</p></article>
-        <article class="step step-four"><span>2026</span><h3>AI & ANALYTICS</h3><p>Worked on EduAdapt and contributed to documentation and dashboard planning in AtmoSync.</p></article>
-        <article class="step step-five"><span>UP NEXT</span><h3>THE NEXT CHAPTER</h3><p>Keep improving, build stronger projects and work towards starting freelance opportunities.</p></article>
+      <div class="projects-grid">
+        <article class="project-card project-featured">
+          <div class="project-top"><span>01 / AI & EDUCATION</span><span>↗</span></div>
+          <div class="project-art art-purple">E<span>A.</span></div>
+          <h3>EduAdapt</h3>
+          <p>AI-powered learning assistant that adapts educational content to different proficiency levels using IBM Granite.</p>
+          <div class="tags"><span>Python</span><span>Flask</span><span>IBM Granite</span></div>
+          <a href="https://eduadaptt-1.onrender.com" target="_blank" rel="noopener">Explore project ↗</a>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span>02 / DEVELOPMENT</span><span>↗</span></div>
+          <div class="project-art art-blue">C<span>+</span></div>
+          <h3>C Mini Projects</h3>
+          <p>A collection of programming practice and mini-project repositories.</p>
+          <div class="tags"><span>C</span><span>Logic</span></div>
+          <a href="https://github.com/pragyansh-cmd/c-mini-projects" target="_blank" rel="noopener">Explore repository ↗</a>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span>03 / BI & ANALYTICS</span><span>↗</span></div>
+          <div class="project-art art-orange">A<span>.</span></div>
+          <h3>AtmoSync</h3>
+          <p>Business intelligence project contributions involving dashboard planning, research and documentation.</p>
+          <div class="tags"><span>BI</span><span>Documentation</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span>04 / CREATIVE DEVELOPMENT</span><span>↗</span></div>
+          <div class="project-art art-green">H<span>P.</span></div>
+          <h3>Hand-Pen</h3>
+          <p>A project from my development portfolio. Explore the repository for details.</p>
+          <div class="tags"><span>Development</span><span>GitHub</span></div>
+          <a href="https://github.com/pragyansh-cmd/Hand-Pen" target="_blank" rel="noopener">Explore repository ↗</a>
+        </article>
+      </div>
+      <a class="text-link" href="https://github.com/pragyansh-cmd" target="_blank" rel="noopener">Discover more on GitHub ↗</a>
+    </section>
+
+    <section class="section journey" id="journey">
+      <div class="section-heading">
+        <p class="eyebrow">04 / EVERY STEP MATTERS</p>
+        <h2>My learning <span>journey.</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item"><span>2025</span><div><h3>The Beginning</h3><p>Started my BCA journey and began building programming foundations.</p></div></div>
+        <div class="timeline-item"><span>2026</span><div><h3>Building & Exploring</h3><p>Worked on projects, explored AI and business intelligence, and participated in internship programs.</p></div></div>
+        <div class="timeline-item"><span>2027</span><div><h3>Growing Further</h3><p>Focused on stronger technical skills, practical experience and new opportunities.</p></div></div>
+        <div class="timeline-item"><span>2028</span><div><h3>The Next Chapter</h3><p>Targeting BCA graduation and the next step in my technology career.</p></div></div>
       </div>
     </section>
 
-    <!-- VALUES -->
-    <section class="values section" id="values">
-      <div class="section-kicker"><span>06 / BEYOND TECHNOLOGY</span><span>VALUES THAT GUIDE ME</span></div>
-      <h2>ROOTED IN VALUES.<br><span>DRIVEN BY CURIOSITY.</span></h2>
-      <div class="values-grid">
-        <article><span>01</span><h3>Akhil Vishwa Gayatri Pariwar</h3><p>A member, guided by a spirit of service, discipline and self-development.</p></article>
-        <article><span>02</span><h3>Nimai Pathshala</h3><p>As Radha Ramaniya, I study Stotra and Shastra and continue learning from spiritual teachings.</p></article>
+    <section class="section experience" id="experience">
+      <div class="section-heading">
+        <p class="eyebrow">05 / EXPERIENCE & RECOGNITION</p>
+        <h2>Learning beyond <span>the classroom.</span></h2>
+      </div>
+      <div class="experience-grid">
+        <article class="experience-card"><span>INTERNSHIP</span><h3>Business Intelligence Intern</h3><p>Infotact Solutions</p></article>
+        <article class="experience-card"><span>CAMPUS COMMUNITY</span><h3>Campus Ambassador</h3><p>Techkriti, IIT Kanpur</p></article>
+        <article class="experience-card"><span>AI & TECHNOLOGY</span><h3>IBM SkillsBuild AICTE Internship Participant</h3><p>Edunet Foundation</p></article>
       </div>
     </section>
 
-    <!-- CONTACT -->
-    <section class="contact section" id="contact">
-      <div class="section-kicker"><span>07 / START A CONVERSATION</span><span>THE NEXT IDEA COULD BE OURS</span></div>
-      <p class="eyebrow">HAVE A PROJECT OR AN OPPORTUNITY?</p>
-      <h2>LET'S MAKE<br><span>IT HAPPEN.</span></h2>
-      <a class="button button-light" href="mailto:pragyanshgaur7@gmail.com">SAY HELLO ↗</a>
+    <section class="section roots" id="roots">
+      <div class="roots-intro">
+        <p class="eyebrow">06 / MY ROOTS & SPIRITUAL JOURNEY</p>
+        <h2>Beyond code.<br><span>Beyond self.</span></h2>
+        <p>Technology is what I learn. My roots are part of who I am.</p>
+      </div>
+      <div class="roots-visual">
+        <img src="krishna.png" alt="Krishna artwork" onerror="this.style.display='none'">
+        <div class="roots-fallback">ॐ</div>
+      </div>
+      <div class="roots-cards">
+        <article class="root-card"><span>01 / CULTURAL ROOTS</span><h3>My Traditional Roots</h3><p>Respect for Indian culture, values, traditions and the wisdom passed through generations.</p></article>
+        <article class="root-card"><span>02 / SPIRITUAL COMMUNITY</span><h3>Akhil Vishva Gayatri Pariwar</h3><p>A spiritual community that is part of my personal journey.</p></article>
+        <article class="root-card"><span>03 / LEARNING & DEVOTION</span><h3>Nimai Pathshala</h3><p>As a Radha Ramaniya, I learn Stotra and Shastra as part of my spiritual journey.</p></article>
+      </div>
+      <blockquote>“I carry my culture in my heart and code with purpose.”</blockquote>
+    </section>
+
+    <section class="section contact" id="contact">
+      <p class="eyebrow">07 / HAVE AN IDEA?</p>
+      <h2>Let's create<br><span>something meaningful.</span></h2>
+      <p>Open to connecting, collaborating and learning together.</p>
+      <a class="btn primary" href="mailto:pragyanshgaur7@gmail.com">Say Hello ↗</a>
       <div class="contact-links">
-        <a href="mailto:pragyanshgaur7@gmail.com">EMAIL</a>
-        <a href="https://www.linkedin.com/in/pragyansh-gaur-457609380/" target="_blank" rel="noopener">LINKEDIN</a>
-        <a href="https://github.com/pragyansh-cmd" target="_blank" rel="noopener">GITHUB</a>
+        <a href="mailto:pragyanshgaur7@gmail.com">Email</a>
+        <a href="https://github.com/pragyansh-cmd" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/pragyansh-gaur-457609380" target="_blank" rel="noopener">LinkedIn</a>
       </div>
-      <footer><span>© <span id="year">2026</span> PRAGYANSH GAUR</span><span>DESIGNED WITH CURIOSITY.</span><a href="#home">BACK TO TOP ↑</a></footer>
     </section>
   </main>
+
+  <footer><a class="logo" href="#home">PG<span>.</span></a><p>Designed with curiosity. Built with purpose.</p><p>© <span id="year"></span> Pragyansh Gaur</p></footer>
 
   <script src="script.js"></script>
 </body>
